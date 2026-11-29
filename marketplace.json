@@ -40,7 +40,7 @@
     "author": "greeeen-dev",
     "name": "Natsumi Browser",
     "description": "Welcome to your personal internet.",
-    "version": "6.12.5",
+    "version": "6.12.6",
     "createdAt": "2024-12-06T10:19:47Z",
     "ai": "no",
     "readme": "https://raw.githubusercontent.com/greeeen-dev/natsumi-browser/main/README.md",
@@ -261,7 +261,7 @@
       }
     },
     "stars": 907,
-    "commit": "9d12ab9962a1213fc287809f4ed657357f5ff1b2"
+    "commit": "c78d2c0c57986464ed9258c7a0eb82d8e7da69fb"
   },
   "Arc-2.0": {
     "id": "Arc-2.0",
