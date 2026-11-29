@@ -347,8 +347,8 @@
     "image": "https://raw.githubusercontent.com/z1n-k/zia/readme-images/hero.webp",
     "readme": "https://raw.githubusercontent.com/z1n-k/zia/main/README.md",
     "author": "z1n-k",
-    "version": "2.122.14",
-    "updatedAt": "2026-11-23T04:48:03Z",
+    "version": "2.122.18",
+    "updatedAt": "2026-11-28T22:31:35Z",
     "style": {
       "chrome": "chrome.css"
     },
@@ -369,8 +369,8 @@
     ],
     "preferences": "preferences.json",
     "homepage": "https://github.com/z1n-k/zia",
-    "stars": 256,
-    "commit": "9b189323970822bc8de2f5ad59952f78284ab338"
+    "stars": 260,
+    "commit": "1cfa8af505518b9c0a9475dfeb4fe9349a4f1da0"
   },
   "zaps-cool-photon-theme": {
     "id": "zaps-cool-photon-theme",
