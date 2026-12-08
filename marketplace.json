@@ -1126,7 +1126,7 @@
   "zen-site-appearance-toggle": {
     "id": "zen-site-appearance-toggle",
     "name": "Zen Site Appearance Toggle",
-    "description": "A toolbar button that toggles website dark/light mode with a single click — with per-workspace defaults. Draggable anywhere in the toolbar like a native button.",
+    "description": "A toolbar button that toggles website dark/light mode with a single click \u2014 with per-workspace defaults. Draggable anywhere in the toolbar like a native button.",
     "homepage": "https://github.com/ravenothere/Zen-Site-Appearance-Toggle",
     "image": "https://raw.githubusercontent.com/ravenothere/Zen-Site-Appearance-Toggle/refs/heads/main/images/zen-site-appearance-toggle-preview.png",
     "style": {
@@ -1623,7 +1623,7 @@
   "f966100a-4fed-4df5-a082-f001c5bd654e": {
     "id": "f966100a-4fed-4df5-a082-f001c5bd654e",
     "name": "Tidy Popup & Extension",
-    "description": "Cleans up popup panels & extensions with optional dividers, compact buttons, and customizable hover colors. Supports using Zen Browser’s primary color or manual light/dark hover colors with conditional preferences.",
+    "description": "Cleans up popup panels & extensions with optional dividers, compact buttons, and customizable hover colors. Supports using Zen Browser\u2019s primary color or manual light/dark hover colors with conditional preferences.",
     "homepage": "https://github.com/rasyidrafi/zen-tidy-popup/",
     "image": "https://github.com/rasyidrafi/zen-tidy-popup/blob/main/thumbnail.png?raw=true",
     "style": {
@@ -2090,7 +2090,7 @@
   "zen-missing-hotkeys": {
     "id": "zen-missing-hotkeys",
     "name": "Zen's Missing Hotkeys",
-    "description": "Adds the tab keyboard shortcuts Zen is missing — close tabs below and close other tabs — each fully customizable (unbound by default).",
+    "description": "Adds the tab keyboard shortcuts Zen is missing \u2014 close tabs below and close other tabs \u2014 each fully customizable (unbound by default).",
     "author": "JiPaix",
     "version": "0.0.3",
     "ai": "partial",
@@ -2559,5 +2559,41 @@
     "updatedAt": "2026-04-21",
     "stars": 0,
     "commit": "54bc7739182eadfcce3831bfaf0303c8de940e78"
+  },
+  "glance-bubbles": {
+    "id": "glance-bubbles",
+    "name": "Glance Bubbles",
+    "author": "YiftahCooper",
+    "ai": "yes",
+    "description": "Minimise a Glance into a bubble on its tab while the page keeps loading. Click the bubble to bring the Glance back; drag it anywhere.",
+    "homepage": "https://github.com/YiftahCooper/Zen-Mods/tree/main/glance-bubbles",
+    "version": "0.1.13",
+    "createdAt": "2026-12-03",
+    "updatedAt": "2026-12-07T20:07:04Z",
+    "style": {
+      "chrome": "chrome.css"
+    },
+    "preferences": "preferences.json",
+    "scripts": {
+      "glance-bubbles.uc.js": {
+        "name": "Glance Bubbles",
+        "description": "Adds a Minimise button to Glance and shows minimised pages as bubbles.",
+        "include": [
+          "chrome://browser/content/browser.xhtml"
+        ]
+      },
+      "glance-bubbles-settings.uc.js": {
+        "name": "Glance Bubbles settings",
+        "description": "Size slider with a preview in this mod's settings.",
+        "include": [
+          "about:preferences*",
+          "about:settings*"
+        ]
+      }
+    },
+    "supportsUnload": true,
+    "fork": [
+      "zen"
+    ]
   }
 }
