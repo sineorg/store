@@ -825,9 +825,9 @@
     "name": "Blended Addressbar",
     "description": "A page-aware addressbar that blends Zen chrome with the active website.",
     "author": "Kostiantyn Kugot",
-    "version": "1.8.2",
+    "version": "1.8.7",
     "ai": "partial",
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-13",
     "tags": [
       "addressbar",
       "urlbar",
@@ -855,8 +855,8 @@
     "image": "https://raw.githubusercontent.com/kkugot/blended-addressbar/main/marketplace-preview.png",
     "createdAt": "2026-01-29",
     "homepage": "https://github.com/kkugot/blended-addressbar",
-    "stars": 23,
-    "commit": "e0169eb5b05315f6c303a2226adb5bc8e19c7ccd"
+    "stars": 24,
+    "commit": "708f233de4f9961638bb40b8c7c31579c2f2332e"
   },
   "zen-tidy-downloads": {
     "id": "zen-tidy-downloads",
