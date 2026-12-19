@@ -555,20 +555,20 @@
     "supportsUnload": true,
     "readme": "https://raw.githubusercontent.com/Starry-AXQG/Context-Menu-Icons/refs/heads/main/README.md",
     "author": "Starry-AXQG",
-    "version": "2.7.6.3",
+    "version": "2.7.6.4",
     "tags": [
       "Context Menu",
       "Icons",
       "Icon Pack"
     ],
     "createdAt": "2025-06-02",
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-19",
     "fork": [
       "zen",
       "firefox"
     ],
-    "stars": 70,
-    "commit": "eafd13b82e6277886ac145a640630f6a842afded"
+    "stars": 73,
+    "commit": "44b9d87421c137d54ea6e6400db6a2e79c7ba204"
   },
   "quick-search-zen-browser": {
     "id": "quick-search-zen-browser",
