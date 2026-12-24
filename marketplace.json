@@ -2294,7 +2294,7 @@
     "name": "AI Tabs Tree",
     "description": "Collapsible tab tree for Zen's vertical sidebar with auto-nesting, navigator panel, guide lines, drag-and-drop, AI organization, and virtual branches.",
     "author": "realSilasYang",
-    "version": "1.2.3",
+    "version": "1.2.3.2",
     "homepage": "https://github.com/realSilasYang/AI-Tabs-Tree",
     "image": "https://raw.githubusercontent.com/realSilasYang/AI-Tabs-Tree/main/.demo/output/preview.png",
     "readme": "https://raw.githubusercontent.com/realSilasYang/AI-Tabs-Tree/main/README.md",
@@ -2326,9 +2326,9 @@
       }
     },
     "createdAt": "2026-11-29",
-    "updatedAt": "2026-12-17",
-    "stars": 1,
-    "commit": "00474250c23e74fd1744e6e67c25bb01537e52ae"
+    "updatedAt": "2026-12-24",
+    "stars": 2,
+    "commit": "0f33038d2d5d376b3a5430ad67a3c565ccd76676"
   },
   "No-Gaps": {
     "id": "No-Gaps",
