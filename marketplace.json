@@ -1269,7 +1269,7 @@
     "image": "https://raw.githubusercontent.com/flantig/Zen-Tab-Wand/main/image.png",
     "author": "franklinl",
     "ai": "yes",
-    "version": "1.0.9.1",
+    "version": "1.1.0",
     "preferences": "preferences.json",
     "tags": [
       "Tabs",
@@ -1279,12 +1279,12 @@
       "Ollama"
     ],
     "createdAt": "2026-05-15",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "fork": [
       "zen"
     ],
     "stars": 13,
-    "commit": "c50f752bc7cdb623ade77490931502491b8b866f"
+    "commit": "8621d5c756b4177d3d9df2b6a7ea8483afacc1f3"
   },
   "customize-collapsed-sidebar": {
     "id": "customize-collapsed-sidebar",
