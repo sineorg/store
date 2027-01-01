@@ -161,8 +161,7 @@ jobs:
           # Sort marketplace by stars
           jq '
             to_entries
-            | sort_by(.value.stars // 0)
-            | reverse
+            | sort_by(-(.value.stars // 0))
             | from_entries
           ' marketplace.json > tmp.json && mv tmp.json marketplace.json
       
