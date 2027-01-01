@@ -1055,7 +1055,7 @@
   "zen-site-appearance-toggle": {
     "id": "zen-site-appearance-toggle",
     "name": "Zen Site Appearance Toggle",
-    "description": "A toolbar button that toggles website dark/light mode with a single click — with per-workspace defaults. Draggable anywhere in the toolbar like a native button.",
+    "description": "A toolbar button that toggles website dark/light mode with a single click \u2014 with per-workspace defaults. Draggable anywhere in the toolbar like a native button.",
     "homepage": "https://github.com/ravenothere/Zen-Site-Appearance-Toggle",
     "image": "https://raw.githubusercontent.com/ravenothere/Zen-Site-Appearance-Toggle/refs/heads/main/images/zen-site-appearance-toggle-preview.png",
     "style": {
@@ -1588,7 +1588,7 @@
   "f966100a-4fed-4df5-a082-f001c5bd654e": {
     "id": "f966100a-4fed-4df5-a082-f001c5bd654e",
     "name": "Tidy Popup & Extension",
-    "description": "Cleans up popup panels & extensions with optional dividers, compact buttons, and customizable hover colors. Supports using Zen Browser’s primary color or manual light/dark hover colors with conditional preferences.",
+    "description": "Cleans up popup panels & extensions with optional dividers, compact buttons, and customizable hover colors. Supports using Zen Browser\u2019s primary color or manual light/dark hover colors with conditional preferences.",
     "homepage": "https://github.com/rasyidrafi/zen-tidy-popup/",
     "image": "https://github.com/rasyidrafi/zen-tidy-popup/blob/main/thumbnail.png?raw=true",
     "style": {
@@ -2162,7 +2162,7 @@
   "zen-missing-hotkeys": {
     "id": "zen-missing-hotkeys",
     "name": "Zen's Missing Hotkeys",
-    "description": "Adds the tab keyboard shortcuts Zen is missing — close tabs below and close other tabs — each fully customizable (unbound by default).",
+    "description": "Adds the tab keyboard shortcuts Zen is missing \u2014 close tabs below and close other tabs \u2014 each fully customizable (unbound by default).",
     "author": "JiPaix",
     "version": "0.0.3",
     "ai": "partial",
@@ -2599,5 +2599,46 @@
     ],
     "stars": 0,
     "commit": "abaefc964507b1b3ed88ebff7d7744d4e9782c17"
+  },
+  "arcturus": {
+    "id": "arcturus",
+    "homepage": "https://github.com/Vierre3/Arcturus",
+    "author": "Vierre3",
+    "name": "Arcturus",
+    "description": "Nebula Nova made to feel like Arc: see-through tab previews, corner video window, tab clean-up, and one settings page for all of it.",
+    "version": "1.4.3",
+    "createdAt": "2026-12-24",
+    "updatedAt": "2026-12-26T17:26:00Z",
+    "readme": "https://raw.githubusercontent.com/Vierre3/Arcturus/main/README.md",
+    "image": "https://raw.githubusercontent.com/Vierre3/Arcturus/main/screenshots/arcturus.png",
+    "style": {
+      "chrome": "userChrome.css",
+      "content": "userContent.css"
+    },
+    "scripts": {
+      "js/nebula.uc.js": {
+        "name": "Arcturus core",
+        "description": "Central script.",
+        "include": [
+          "chrome://browser/content/browser.xhtml"
+        ]
+      },
+      "js/pip.uc.js": {
+        "name": "Video window",
+        "description": "Behaviour of the picture-in-picture window.",
+        "include": [
+          "chrome://global/content/pictureinpicture/player.xhtml"
+        ]
+      }
+    },
+    "preferences": "preferences.json",
+    "tags": [
+      "content",
+      "chrome",
+      "minimal"
+    ],
+    "fork": [
+      "zen"
+    ]
   }
 }
